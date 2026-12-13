@@ -1,0 +1,22 @@
+{
+  "appId": "com.makaramersin.keresteustasi",
+  "appName": "Kereste Ustası",
+  "webDir": "www",
+  "ios": {
+    "backgroundColor": "#1f4019",
+    "contentInset": "never",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 800,
+      "backgroundColor": "#1f4019",
+      "showSpinner": false
+    },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

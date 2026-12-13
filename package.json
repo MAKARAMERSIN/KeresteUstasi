@@ -1,0 +1,21 @@
+{
+  "name": "keresteustasi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kereste Ustası - ağaç kes, kereste sat, ormanını büyüt",
+  "scripts": {
+    "www": "rm -rf www && mkdir -p www && cp -r index.html lib fonts ikon-192.png gizlilik.html destek.html www/",
+    "sync": "npm run www && npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/app": "9.0.2",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/haptics": "9.0.0",
+    "@capacitor/ios": "9.1.0",
+    "@capacitor/preferences": "9.0.2",
+    "@capacitor/splash-screen": "9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.1.0"
+  }
+}
